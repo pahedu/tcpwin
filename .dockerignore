@@ -1,0 +1,7 @@
+bin/
+*.csv
+internal/tracer/tcpwin_*_bpfel.go
+internal/tracer/tcpwin_*_bpfel.o
+internal/tracer/tcpwin_*_bpfeb.go
+internal/tracer/tcpwin_*_bpfeb.o
+.git/
